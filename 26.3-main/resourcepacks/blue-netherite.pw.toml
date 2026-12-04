@@ -1,0 +1,13 @@
+name = "Blue Netherite"
+filename = "Blue Netherite[1.2.1].zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/OL1EGja1/versions/X2wHMxlj/Blue%20Netherite%5B1.2.1%5D.zip"
+hash-format = "sha512"
+hash = "504beca9540fa2498933d002ce26fefadae152d8bcaa3f54c461562c8c7759ed6fa2a8c22ec9f0a13738b23f5dc0d8dec5d7fd808901081842626d54f7e2f992"
+
+[update]
+[update.modrinth]
+mod-id = "OL1EGja1"
+version = "X2wHMxlj"

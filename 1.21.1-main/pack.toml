@@ -1,0 +1,13 @@
+name = "1.21.11 main"
+author = "ilfana"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "71ab351b7458fab5cae8296fdb16e876368877ee9ba7b7635298d23e4993e405"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "1.21.11"
