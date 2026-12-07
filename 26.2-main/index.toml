@@ -1,0 +1,171 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/3dskinlayers.pw.toml"
+hash = "6e9c21a41c740cb7de92084242306a372464da053e7394e480ed1bf016af5375"
+metafile = true
+
+[[files]]
+file = "mods/advancement-plaques.pw.toml"
+hash = "250f6f7cda563380af599db2609966c401296d2a01a15b132bf74a5966b70c5d"
+metafile = true
+
+[[files]]
+file = "mods/appleskin.pw.toml"
+hash = "62feaecc7c5afcf698c72f5f5edfda9562a2b2b6da30868cd36474c813073348"
+metafile = true
+
+[[files]]
+file = "mods/betterf3.pw.toml"
+hash = "85af667c4175a0ef668a8892bc4999a01626255af533ec20774c8d57cb8ca2d6"
+metafile = true
+
+[[files]]
+file = "mods/c2me-fabric.pw.toml"
+hash = "ea5a796baff00227ac1bc99220591a0fea80b6bf533c56f3c7d4a2b4e0b616b7"
+metafile = true
+
+[[files]]
+file = "mods/chat-heads.pw.toml"
+hash = "6f98e08312cf2b0951b5fe94cbb33e9fbf7741a11e8c7656b578df299acf002f"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "7fa9592b9948b8809018a4e7c3ca7da4d19fc5ef8c03021414cb22ae0253f083"
+metafile = true
+
+[[files]]
+file = "mods/customskinloader.pw.toml"
+hash = "6dc69e48da9a2dadcce285602296efc868b9e429ff3c7cc7a4e99c5dcd10e61a"
+metafile = true
+
+[[files]]
+file = "mods/entityculling.pw.toml"
+hash = "21a57a49527bc75400997404c439579c3e2c64a66e28e9e6a6a5528579fc11b2"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "2fff689788e2214c897176418515f2aa832e4ea93dcd09d7947aa1072318db48"
+metafile = true
+
+[[files]]
+file = "mods/fabric-language-kotlin.pw.toml"
+hash = "df3067d110b603115321ce67f9839cdbd9d7105551215b8e354f8d058fa8511d"
+metafile = true
+
+[[files]]
+file = "mods/freecam.pw.toml"
+hash = "d4148f0bde3f2fde4c254d34223531aa2253c5c89174df92b1ed83b2f138b7d7"
+metafile = true
+
+[[files]]
+file = "mods/iceberg.pw.toml"
+hash = "97d5de291ce8d6f2a8b1c2b1dfd7eaf2f07923ebc64939d855da85f84a05d4fd"
+metafile = true
+
+[[files]]
+file = "mods/immediatelyfast.pw.toml"
+hash = "fcd0dedf8a47b5e5e298cb9e26fe8f9bb3be8ac892e7ad238f8f781c0faaf2bd"
+metafile = true
+
+[[files]]
+file = "mods/jade.pw.toml"
+hash = "427ac639f77e4ed43b801c3597c959f96a054ecb8d531971c11f7d860748d45e"
+metafile = true
+
+[[files]]
+file = "mods/jei.pw.toml"
+hash = "79cba17586f9e61435626c9e50fb3d860f26d31adf08c95511e0f37fe23a06cc"
+metafile = true
+
+[[files]]
+file = "mods/lambdynamiclights.pw.toml"
+hash = "a5a49f16c46123806cd53726bf7f99e0a1b250293a4492f695944afc8bd32fb2"
+metafile = true
+
+[[files]]
+file = "mods/lithium.pw.toml"
+hash = "a5ee497ec151dd6e6b946091e12e2c56362e5c772c4b8ea175b2e81277cc708d"
+metafile = true
+
+[[files]]
+file = "mods/mezzconfig.pw.toml"
+hash = "f23acccdc470ceaa06bee5b28be6bde3960ef0d4cf64a00227d006006a47a026"
+metafile = true
+
+[[files]]
+file = "mods/modmenu.pw.toml"
+hash = "de2e007576747627a7e7e0ca501dad4918da90b1f817466171a61ee42b05bfa0"
+metafile = true
+
+[[files]]
+file = "mods/moreculling.pw.toml"
+hash = "b0cef2e629e1304d1843cf2bb48c08cacf7beb1d18f28e02cb7f18507516446c"
+metafile = true
+
+[[files]]
+file = "mods/placeholder-api.pw.toml"
+hash = "b234ade7fd54bb9d99c27769cd1635b18835752676d0cdd0a29af2b4146251a8"
+metafile = true
+
+[[files]]
+file = "mods/shulkerboxtooltip.pw.toml"
+hash = "7326dff013cbe7499db0fa22ac22d4546f57957f5cc6f0d9b030facd0b4b3cde"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "124830f187011af4a7b0cc48f3b64880535cd2af7af8489bafa0b25a2cb74ec1"
+metafile = true
+
+[[files]]
+file = "mods/status-effect-bars.pw.toml"
+hash = "a175ca70f988a515935804287a4fa3534ce213365587ddb4bc54c9d127e6eda5"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-minimap.pw.toml"
+hash = "fb5af16d98267bef161288f0793c9693550668c89e339a9221c8596ad8ddf223"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-world-map.pw.toml"
+hash = "b6579fcc1fbfd5b2f765f88a96ec1d1fb91a20ed88c729d6b642b15b7bb9b975"
+metafile = true
+
+[[files]]
+file = "mods/yacl.pw.toml"
+hash = "ced90938fd1163665019ffdc09a3c44f1b2b0eef963ac1e8abac5ee410978612"
+metafile = true
+
+[[files]]
+file = "mods/zoomify.pw.toml"
+hash = "8b71c54a8eb1e7d3a6795450659f3f45c42cedb90eb139803d51e2593f7e3afe"
+metafile = true
+
+[[files]]
+file = "resourcepacks/blue-netherite.pw.toml"
+hash = "88c76ef971a740f0e97e847084e73df9cb63953e4693880940194a795766c18d"
+metafile = true
+
+[[files]]
+file = "resourcepacks/low-shield-pack.pw.toml"
+hash = "0232bca4bc7efb1eff13c0c44799ac10292e084dcc776698dfc1698382409fde"
+metafile = true
+
+[[files]]
+file = "resourcepacks/new-glowing-ores.pw.toml"
+hash = "e2142f381a0d138f293047714ab15355dea2a1218836227b29a79f7f00b02ec6"
+metafile = true
+
+[[files]]
+file = "resourcepacks/redstone-tweaks.pw.toml"
+hash = "bdd44a1e95a9f71075abe129a4ea5395d08e7ca66fe2269621916ddbfd766bd2"
+metafile = true
+
+[[files]]
+file = "resourcepacks/unique-dark.pw.toml"
+hash = "e7e1c33395228298c84ce0caa62db7b9ce623fb21cfe2cc0499cf5faa4585aa6"
+metafile = true
